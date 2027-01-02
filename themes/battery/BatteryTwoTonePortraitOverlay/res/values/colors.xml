@@ -4,6 +4,6 @@
     SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <color name="config_batterymeterChargingFillColor">#00000000</color>
+    <color name="config_batterymeterChargingFillColor">#ff18cc47</color>
     <color name="config_batterymeterPowerSaveFillColor">#00000000</color>
 </resources>
